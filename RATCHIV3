@@ -198,8 +198,8 @@ do
     end
 
     local BODY_PARTS = {
-        "UpperTorso",
         "Torso",
+        "UpperTorso",
         "HumanoidRootPart",
         "Head",
         "RightUpperArm",
