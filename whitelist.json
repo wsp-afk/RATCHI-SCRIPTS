@@ -1,0 +1,7 @@
+{
+  "users": [
+    "wsp-afk",
+    { "name": "RAICHIONTOP", "active": true },
+    { "name": "Test", "active": false }
+  ]
+}
